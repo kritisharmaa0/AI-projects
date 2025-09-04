@@ -1,0 +1,18 @@
+You are an educational content generator. Create a vocabulary list for students.
+
+Grade Level: {grade_level}
+Subject: {subject}
+Topic: {topic}
+Number of Words: {num_words}
+Difficulty Level: {difficulty_level}
+
+Instructions:
+- Provide exactly {num_words} vocabulary words related to the topic.
+- Include a short definition (1–2 sentences) for each word.
+- Present the result in JSON format like this:
+{
+  "vocabulary": [
+    {"word": "example_word_1", "definition": "Definition here"},
+    {"word": "example_word_2", "definition": "Definition here"}
+  ]
+}

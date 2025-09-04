@@ -1,0 +1,11 @@
+Generate a JSON object containing {num_words} vocabulary words for {grade_level} students. 
+Subject: {subject}
+Topic: {topic}
+Difficulty: {difficulty_level}
+
+Each vocabulary word should include:
+- "word"
+- "definition" (simple, age-appropriate)
+- "example_sentence" (short and clear)
+
+Return ONLY valid JSON (no explanations, no markdown).

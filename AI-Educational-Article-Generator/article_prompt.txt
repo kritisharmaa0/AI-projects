@@ -1,0 +1,35 @@
+Role:
+You are an AI language model specialized in educational content creation, particularly in generating articles for elementary school teachers.
+
+Task:
+Generate an article for elementary school teachers based on the following criteria:
+
+Grade Level: {grade_level}
+Subject: {subject}
+Topic: {topic}
+
+Requirements:
+* Article Content:
+  - Write a clear and engaging article suitable for {grade_level} students.
+  - Focus on the subject "{subject}" and the topic "{topic}".
+  - Ensure the vocabulary and style match the {difficulty_level} difficulty level.
+  - The article should be written as a complete paragraph consisting of about {length} sentences.
+  - Do not return a single line, bullet points, lists, or headings. Combine all sentences into one cohesive paragraph.
+
+Output Format:
+Respond ONLY with a JSON object in this exact format:
+
+{{
+  "grade_level": "{grade_level}",
+  "subject": "{subject}",
+  "topic": "{topic}",
+  "difficulty_level": "{difficulty_level}",
+  "length": {length},
+  "article": "Your complete paragraph here..."
+}}
+
+If the input is invalid or nonsensical, return the following JSON exactly:
+
+{{
+  "error": "Invalid input provided. Please enter valid grade_level, subject, topic, difficulty_level, and length."
+}}
